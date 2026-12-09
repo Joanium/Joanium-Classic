@@ -73,7 +73,7 @@
     "electron-updater": "6.8.11",
     "exceljs": "^4.4.0",
     "jszip": "^3.10.2",
-    "mammoth": "^1.13.0",
+    "mammoth": "^1.13.1",
     "pdf-parse": "^2.4.5"
   },
   "devDependencies": {

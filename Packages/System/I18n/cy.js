@@ -32,7 +32,7 @@
     updatingMemory: 'Diweddaru cof…',
     catchingUpMemory: "Dal i fyny â'r cof…",
     madeWithLove:
-      'Wedi\'i wneud gyda ❤️ gan <a href="https://joeljolly.vercel.app" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>',
+      'Wedi\'i wneud gyda ❤️ gan <a href="https://joeljolly.vercel.app?source=joaniumclassic" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>',
   },
   project: {
     open: 'Agor',
@@ -452,7 +452,7 @@
     description: 'Eich cynorthwyydd AI personol clyfar, dibynadwy, a chyfeillgar.',
     sponsorBtn: 'Noddi ar GitHub',
     madeWithLove:
-      'Wedi\'i wneud gyda ❤️ gan <a href="https://joeljolly.vercel.app" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>',
+      'Wedi\'i wneud gyda ❤️ gan <a href="https://joeljolly.vercel.app?source=joaniumclassic?source=joaniumclassic" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>',
     downloading: 'Llwytho diweddariad i lawr\u2026',
     updateReady: 'Diweddariad yn barod \u2014 yn gosod wrth gau',
   },

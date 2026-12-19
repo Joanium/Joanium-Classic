@@ -33,7 +33,7 @@
     updatingMemory: 'Ενημέρωση μνήμης…',
     catchingUpMemory: 'Συγχρονισμός μνήμης…',
     madeWithLove:
-      'Φτιαγμένο με ❤️ από <a href="https://joeljolly.vercel.app" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>',
+      'Φτιαγμένο με ❤️ από <a href="https://joeljolly.vercel.app?source=joaniumclassic" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>',
   },
   project: {
     open: 'Άνοιγμα',
@@ -461,7 +461,7 @@
     description: 'Ο έξυπνος, αξιόπιστος και φιλικός προσωπικός σου βοηθός AI.',
     sponsorBtn: 'Χορηγία στο GitHub',
     madeWithLove:
-      'Φτιαγμένο με ❤️ από <a href="https://joeljolly.vercel.app" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>',
+      'Φτιαγμένο με ❤️ από <a href="https://joeljolly.vercel.app?source=joaniumclassic" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>',
     downloading: 'Λήψη ενημέρωσης\u2026',
     updateReady: 'Η ενημέρωση είναι έτοιμη \u2014 εγκαθίσταται κατά την έξοδο',
   },

@@ -33,7 +33,7 @@
     updatingMemory: 'Mise à jour de la mémoire\u2026',
     catchingUpMemory: 'Synchronisation de la mémoire\u2026',
     madeWithLove:
-      'Fait avec ❤️ par <a href="https://joeljolly.vercel.app" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>',
+      'Fait avec ❤️ par <a href="https://joeljolly.vercel.app?source=joaniumclassic" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>',
   },
   project: {
     open: 'Ouvrir',
@@ -476,7 +476,7 @@
     description: 'Votre assistant IA personnel intelligent, fiable et convivial.',
     sponsorBtn: 'Sponsoriser sur GitHub',
     madeWithLove:
-      'Fait avec ❤️ par <a href="https://joeljolly.vercel.app" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>',
+      'Fait avec ❤️ par <a href="https://joeljolly.vercel.app?source=joaniumclassic" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>',
     downloading: 'Téléchargement de la mise à jour\u2026',
     updateReady: "Mise à jour prête \u2014 s'installe à la fermeture",
   },

@@ -32,7 +32,7 @@
     updatingMemory: 'Opdaterer hukommelse…',
     catchingUpMemory: 'Indhenter hukommelse…',
     madeWithLove:
-      'Lavet med ❤️ af <a href="https://joeljolly.vercel.app" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>',
+      'Lavet med ❤️ af <a href="https://joeljolly.vercel.app?source=joaniumclassic" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>',
   },
   project: {
     open: 'Åbn',
@@ -449,7 +449,7 @@
     description: 'Din smarte, pålidelige og venlige personlige AI-assistent.',
     sponsorBtn: 'Sponsor på GitHub',
     madeWithLove:
-      'Lavet med ❤️ af <a href="https://joeljolly.vercel.app" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>',
+      'Lavet med ❤️ af <a href="https://joeljolly.vercel.app?source=joaniumclassic" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>',
     downloading: 'Henter opdatering\u2026',
     updateReady: 'Opdatering klar \u2014 installeres ved afslutning',
   },

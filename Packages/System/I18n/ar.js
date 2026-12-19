@@ -32,7 +32,7 @@
     updatingMemory: 'جارٍ تحديث الذاكرة…',
     catchingUpMemory: 'جارٍ مزامنة الذاكرة…',
     madeWithLove:
-      'صُنع بـ ❤️ بواسطة <a href="https://joeljolly.vercel.app" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>',
+      'صُنع بـ ❤️ بواسطة <a href="https://joeljolly.vercel.app?source=joaniumclassic" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>',
   },
   project: {
     open: 'فتح',
@@ -440,7 +440,7 @@
     description: 'مساعدك الشخصي للذكاء الاصطناعي الذكي والموثوق والودود.',
     sponsorBtn: 'ادعم على GitHub',
     madeWithLove:
-      'صُنع بـ ❤️ بواسطة <a href="https://joeljolly.vercel.app" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>',
+      'صُنع بـ ❤️ بواسطة <a href="https://joeljolly.vercel.app?source=joaniumclassic" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>',
     downloading: 'جارٍ تنزيل التحديث\u2026',
     updateReady: 'التحديث جاهز \u2014 يُثبَّت عند الخروج',
   },

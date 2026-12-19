@@ -32,7 +32,7 @@
     updatingMemory: 'Uppfæri minni…',
     catchingUpMemory: 'Samstilli minni…',
     madeWithLove:
-      'Búið til með ❤️ af <a href="https://joeljolly.vercel.app" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>',
+      'Búið til með ❤️ af <a href="https://joeljolly.vercel.app?source=joaniumclassic" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>',
   },
   project: {
     open: 'Opna',
@@ -448,7 +448,7 @@
     description: 'Þinn snjalli, áreiðanlegi og vingjarnlegi persónulegi gervigreindaaðstoðarmaður.',
     sponsorBtn: 'Styrkja á GitHub',
     madeWithLove:
-      'Búið til með ❤️ af <a href="https://joeljolly.vercel.app" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>',
+      'Búið til með ❤️ af <a href="https://joeljolly.vercel.app?source=joaniumclassic" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>',
     downloading: 'Sæki uppfærslu\u2026',
     updateReady: 'Uppfærsla tilbúin \u2014 setur upp við lok',
   },

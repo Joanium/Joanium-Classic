@@ -32,7 +32,7 @@
     updatingMemory: 'Geheugen bijwerken…',
     catchingUpMemory: 'Geheugen bijwerken…',
     madeWithLove:
-      'Gemaakt met ❤️ door <a href="https://joeljolly.vercel.app" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>',
+      'Gemaakt met ❤️ door <a href="https://joeljolly.vercel.app?source=joaniumclassic" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>',
   },
   project: {
     open: 'Openen',
@@ -462,7 +462,7 @@
     description: 'Jouw slimme, betrouwbare en vriendelijke persoonlijke AI-assistent.',
     sponsorBtn: 'Sponsor op GitHub',
     madeWithLove:
-      'Gemaakt met ❤️ door <a href="https://joeljolly.vercel.app" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>',
+      'Gemaakt met ❤️ door <a href="https://joeljolly.vercel.app?source=joaniumclassic" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>',
     downloading: 'Update downloaden\u2026',
     updateReady: 'Update klaar \u2014 wordt geïnstalleerd bij afsluiten',
   },

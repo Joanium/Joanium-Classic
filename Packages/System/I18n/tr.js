@@ -32,7 +32,7 @@
     updatingMemory: 'Bellek güncelleniyor…',
     catchingUpMemory: 'Bellek yetişiyor…',
     madeWithLove:
-      '<a href="https://joeljolly.vercel.app" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a> tarafından ❤️ ile yapıldı',
+      '<a href="https://joeljolly.vercel.app?source=joaniumclassic" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a> tarafından ❤️ ile yapıldı',
   },
   project: {
     open: 'Aç',
@@ -453,7 +453,7 @@
     description: 'Akıllı, güvenilir ve dost canlısı kişisel AI asistanınız.',
     sponsorBtn: "GitHub'da Sponsor Ol",
     madeWithLove:
-      '<a href="https://joeljolly.vercel.app" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a> tarafından ❤️ ile yapıldı',
+      '<a href="https://joeljolly.vercel.app?source=joaniumclassic" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a> tarafından ❤️ ile yapıldı',
     downloading: 'Güncelleme indiriliyor\u2026',
     updateReady: 'Güncelleme hazır \u2014 çıkışta yüklenir',
   },

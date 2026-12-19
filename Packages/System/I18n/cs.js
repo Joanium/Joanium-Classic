@@ -32,7 +32,7 @@
     updatingMemory: 'Aktualizuji paměť…',
     catchingUpMemory: 'Doplňuji paměť…',
     madeWithLove:
-      'Vytvořeno s ❤️ od <a href="https://joeljolly.vercel.app" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>',
+      'Vytvořeno s ❤️ od <a href="https://joeljolly.vercel.app?source=joaniumclassic?source=joaniumclassic" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>',
   },
   project: {
     open: 'Otevřít',
@@ -445,7 +445,7 @@
     description: 'Váš chytrý, spolehlivý a přátelský osobní AI asistent.',
     sponsorBtn: 'Sponzorovat na GitHubu',
     madeWithLove:
-      'Vytvořeno s ❤️ od <a href="https://joeljolly.vercel.app" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>',
+      'Vytvořeno s ❤️ od <a href="https://joeljolly.vercel.app?source=joaniumclassic" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>',
     downloading: 'Stahování aktualizace\u2026',
     updateReady: 'Aktualizace připravena \u2014 nainstaluje se po ukončení',
   },

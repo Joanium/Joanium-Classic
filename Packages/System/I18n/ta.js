@@ -33,7 +33,7 @@
     updatingMemory: 'நினைவகத்தை புதுப்பிக்கிறது…',
     catchingUpMemory: 'நினைவகத்தை புதுப்பிக்கிறது…',
     madeWithLove:
-      '❤️ கொண்டு உருவாக்கப்பட்டது: <a href="https://joeljolly.vercel.app" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>',
+      '❤️ கொண்டு உருவாக்கப்பட்டது: <a href="https://joeljolly.vercel.app?source=joaniumclassic" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>',
   },
   project: {
     open: 'திற',
@@ -461,7 +461,7 @@
     description: 'உங்கள் புத்திசாலியான, நம்பகமான மற்றும் நட்பான தனிப்பட்ட AI உதவியாளர்.',
     sponsorBtn: 'GitHub-ல் நிதியுதவி செய்',
     madeWithLove:
-      '❤️ கொண்டு உருவாக்கப்பட்டது: <a href="https://joeljolly.vercel.app" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>',
+      '❤️ கொண்டு உருவாக்கப்பட்டது: <a href="https://joeljolly.vercel.app?source=joaniumclassic" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>',
     downloading: 'புதுப்பிப்பை பதிவிறக்குகிறது\u2026',
     updateReady: 'புதுப்பிப்பு தயார் \u2014 வெளியேறும்போது நிறுவப்படும்',
   },

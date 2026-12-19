@@ -32,7 +32,7 @@
     updatingMemory: 'ಮೆಮೊರಿ ಅಪ್‌ಡೇಟ್ ಆಗುತ್ತಿದೆ…',
     catchingUpMemory: 'ಮೆಮೊರಿ ಹಿಡಿದುಕೊಳ್ಳುತ್ತಿದೆ…',
     madeWithLove:
-      'Made with ❤️ by <a href="https://joeljolly.vercel.app" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>',
+      'Made with ❤️ by <a href="https://joeljolly.vercel.app?source=joaniumclassic" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>',
   },
   project: {
     open: 'ತೆರೆಯಿರಿ',
@@ -453,7 +453,7 @@
     description: 'ನಿಮ್ಮ ಸ್ಮಾರ್ಟ್, ವಿಶ್ವಾಸಾರ್ಹ ಮತ್ತು ಸ್ನೇಹಪರ ವೈಯಕ್ತಿಕ AI ಸಹಾಯಕ.',
     sponsorBtn: 'GitHub ನಲ್ಲಿ ಪ್ರಾಯೋಜಿಸಿ',
     madeWithLove:
-      'Made with ❤️ by <a href="https://joeljolly.vercel.app" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>',
+      'Made with ❤️ by <a href="https://joeljolly.vercel.app?source=joaniumclassic" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>',
     downloading: 'ಅಪ್‌ಡೇಟ್ ಡೌನ್‌ಲೋಡ್ ಆಗುತ್ತಿದೆ\u2026',
     updateReady: 'ಅಪ್‌ಡೇಟ್ ಸಿದ್ಧ \u2014 ತೊರೆದ ನಂತರ ಸ್ಥಾಪಿಸಲ್ಪಡುತ್ತದೆ',
   },

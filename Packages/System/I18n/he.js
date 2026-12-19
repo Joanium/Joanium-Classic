@@ -32,7 +32,7 @@
     updatingMemory: 'מעדכן זיכרון…',
     catchingUpMemory: 'מסנכרן זיכרון…',
     madeWithLove:
-      'נוצר באהבה ❤️ על ידי <a href="https://joeljolly.vercel.app" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>',
+      'נוצר באהבה ❤️ על ידי <a href="https://joeljolly.vercel.app?source=joaniumclassic" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>',
   },
   project: {
     open: 'פתח',
@@ -434,7 +434,7 @@
     description: 'העוזר האישי החכם, האמין והידידותי שלך ב-AI.',
     sponsorBtn: 'חסוֹן ב-GitHub',
     madeWithLove:
-      'נוצר באהבה ❤️ על ידי <a href="https://joeljolly.vercel.app" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>',
+      'נוצר באהבה ❤️ על ידי <a href="https://joeljolly.vercel.app?source=joaniumclassic" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>',
     downloading: 'מוריד עדכון\u2026',
     updateReady: 'העדכון מוכן \u2014 יותקן בסגירה',
   },

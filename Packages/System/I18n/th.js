@@ -32,7 +32,7 @@
     updatingMemory: 'กำลังอัปเดตความจำ…',
     catchingUpMemory: 'กำลังตามทันความจำ…',
     madeWithLove:
-      'สร้างด้วย ❤️ โดย <a href="https://joeljolly.vercel.app" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>',
+      'สร้างด้วย ❤️ โดย <a href="https://joeljolly.vercel.app?source=joaniumclassic" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>',
   },
   project: {
     open: 'เปิด',
@@ -441,7 +441,7 @@
     description: 'ผู้ช่วย AI ส่วนตัวที่ฉลาด เชื่อถือได้ และเป็นมิตรของคุณ',
     sponsorBtn: 'สนับสนุนบน GitHub',
     madeWithLove:
-      'สร้างด้วย ❤️ โดย <a href="https://joeljolly.vercel.app" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>',
+      'สร้างด้วย ❤️ โดย <a href="https://joeljolly.vercel.app?source=joaniumclassic" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>',
     downloading: 'กำลังดาวน์โหลดอัปเดต\u2026',
     updateReady: 'อัปเดตพร้อมแล้ว \u2014 ติดตั้งเมื่อออก',
   },

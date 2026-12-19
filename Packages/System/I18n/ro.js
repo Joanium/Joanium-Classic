@@ -32,7 +32,7 @@
     updatingMemory: 'Se actualizează memoria…',
     catchingUpMemory: 'Se sincronizează memoria…',
     madeWithLove:
-      'Creat cu ❤️ de <a href="https://joeljolly.vercel.app" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>',
+      'Creat cu ❤️ de <a href="https://joeljolly.vercel.app?source=joaniumclassic" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>',
   },
   project: {
     open: 'Deschide',
@@ -466,7 +466,7 @@
     description: 'Asistentul tău personal AI inteligent, de încredere și prietenos.',
     sponsorBtn: 'Sponsor pe GitHub',
     madeWithLove:
-      'Creat cu ❤️ de <a href="https://joeljolly.vercel.app" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>',
+      'Creat cu ❤️ de <a href="https://joeljolly.vercel.app?source=joaniumclassic" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>',
     downloading: 'Se descarcă actualizarea\u2026',
     updateReady: 'Actualizare gata \u2014 se instalează la ieșire',
   },

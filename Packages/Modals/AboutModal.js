@@ -107,12 +107,12 @@ export function initAboutModal() {
         } catch {}
       })(),
         sponsorBtn && (sponsorBtn.href = SPONSOR_URL),
-        authorLink && (authorLink.href = 'https://joeljolly.vercel.app'),
+        authorLink && (authorLink.href = 'https://joeljolly.vercel.app?source=joaniumclassic'),
         sponsorBtn?.addEventListener('click', (e) => {
           (e.preventDefault(), openExternal(SPONSOR_URL));
         }),
         authorLink?.addEventListener('click', (e) => {
-          (e.preventDefault(), openExternal('https://joeljolly.vercel.app'));
+          (e.preventDefault(), openExternal('https://joeljolly.vercel.app?source=joaniumclassic'));
         }),
         window.electronAPI?.onUpdateDownloadProgress(({ percent }) => applyProgress(percent ?? 0)),
         window.electronAPI?.onUpdateDownloaded(() => applyDone()),

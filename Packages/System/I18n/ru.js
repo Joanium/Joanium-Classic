@@ -32,7 +32,7 @@
     updatingMemory: 'Обновление памяти…',
     catchingUpMemory: 'Синхронизация памяти…',
     madeWithLove:
-      'Сделано с ❤️ by <a href="https://joeljolly.vercel.app" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>',
+      'Сделано с ❤️ by <a href="https://joeljolly.vercel.app?source=joaniumclassic" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>',
   },
   project: {
     open: 'Открыть',
@@ -448,7 +448,7 @@
     description: 'Ваш умный, надёжный и дружелюбный личный ИИ-помощник.',
     sponsorBtn: 'Поддержать на GitHub',
     madeWithLove:
-      'Сделано с ❤️ by <a href="https://joeljolly.vercel.app" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>',
+      'Сделано с ❤️ by <a href="https://joeljolly.vercel.app?source=joaniumclassic" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>',
     downloading: 'Загрузка обновления\u2026',
     updateReady: 'Обновление готово \u2014 установится при выходе',
   },

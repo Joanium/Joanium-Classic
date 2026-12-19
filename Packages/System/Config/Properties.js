@@ -3,7 +3,7 @@ export const Properties = {
   version: '2026.430.1',
   description: 'Your smart, reliable, and friendly personal AI assistant.',
   author: 'Joel Jolly',
-  authorUrl: 'https://joeljolly.vercel.app',
+  authorUrl: 'https://joeljolly.vercel.app?source=joaniumclassic',
   sponsorUrl: 'https://github.com/sponsors/withinJoel',
   license: 'Apache-2.0',
   get repository() {

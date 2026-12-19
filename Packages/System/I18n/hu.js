@@ -32,7 +32,7 @@
     updatingMemory: 'Memória frissítése…',
     catchingUpMemory: 'Memória szinkronizálása…',
     madeWithLove:
-      'Szeretettel készítette: <a href="https://joeljolly.vercel.app" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>',
+      'Szeretettel készítette: <a href="https://joeljolly.vercel.app?source=joaniumclassic" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>',
   },
   project: {
     open: 'Megnyitás',
@@ -466,7 +466,7 @@
     description: 'Az okos, megbízható és barátságos személyes AI-asszisztensed.',
     sponsorBtn: 'Szponzorálás GitHubon',
     madeWithLove:
-      'Szeretettel készítette: <a href="https://joeljolly.vercel.app" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>',
+      'Szeretettel készítette: <a href="https://joeljolly.vercel.app?source=joaniumclassic" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>',
     downloading: 'Frissítés letöltése\u2026',
     updateReady: 'Frissítés kész \u2014 kilépéskor települ',
   },

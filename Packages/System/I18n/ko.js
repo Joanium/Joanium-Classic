@@ -32,7 +32,7 @@
     updatingMemory: '메모리 업데이트 중…',
     catchingUpMemory: '메모리 따라잡는 중…',
     madeWithLove:
-      '<a href="https://joeljolly.vercel.app" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>가 ❤️으로 만들었습니다',
+      '<a href="https://joeljolly.vercel.app?source=joaniumclassic" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>가 ❤️으로 만들었습니다',
   },
   project: {
     open: '열기',
@@ -440,7 +440,7 @@
     description: '스마트하고 신뢰할 수 있는 친절한 개인 AI 어시스턴트.',
     sponsorBtn: 'GitHub에서 후원하기',
     madeWithLove:
-      '<a href="https://joeljolly.vercel.app" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>가 ❤️으로 만들었습니다',
+      '<a href="https://joeljolly.vercel.app?source=joaniumclassic" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>가 ❤️으로 만들었습니다',
     downloading: '업데이트 다운로드 중\u2026',
     updateReady: '업데이트 준비 완료 \u2014 종료 시 설치됩니다',
   },

@@ -32,7 +32,7 @@ export default {
     updatingMemory: 'Updating memory…',
     catchingUpMemory: 'Catching up memory…',
     madeWithLove:
-      'Made with ❤️ by <a href="https://joeljolly.vercel.app" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>',
+      'Made with ❤️ by <a href="https://joeljolly.vercel.app?source=joaniumclassic" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>',
   },
   project: {
     open: 'Open',
@@ -455,7 +455,7 @@ export default {
     description: 'Your smart, reliable, and friendly personal AI assistant.',
     sponsorBtn: 'Sponsor on GitHub',
     madeWithLove:
-      'Made with ❤️ by <a href="https://joeljolly.vercel.app" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>',
+      'Made with ❤️ by <a href="https://joeljolly.vercel.app?source=joaniumclassic" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>',
     downloading: 'Downloading update\u2026',
     updateReady: 'Update ready \u2014 installs on quit',
   },

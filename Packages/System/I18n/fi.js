@@ -32,7 +32,7 @@
     updatingMemory: 'Päivitetään muistia…',
     catchingUpMemory: 'Synkronoidaan muistia…',
     madeWithLove:
-      'Tehty ❤️:llä — <a href="https://joeljolly.vercel.app" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>',
+      'Tehty ❤️:llä — <a href="https://joeljolly.vercel.app?source=joaniumclassic" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>',
   },
   project: {
     open: 'Avaa',
@@ -453,7 +453,7 @@
     description: 'Älykäs, luotettava ja ystävällinen henkilökohtainen tekoälyavustajasi.',
     sponsorBtn: 'Sponsoroi GitHubissa',
     madeWithLove:
-      'Tehty ❤️:llä — <a href="https://joeljolly.vercel.app" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>',
+      'Tehty ❤️:llä — <a href="https://joeljolly.vercel.app?source=joaniumclassic" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>',
     downloading: 'Ladataan päivitystä\u2026',
     updateReady: 'Päivitys valmis \u2014 asentuu sulkemisen yhteydessä',
   },

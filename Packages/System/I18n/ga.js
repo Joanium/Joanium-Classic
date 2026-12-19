@@ -32,7 +32,7 @@
     updatingMemory: 'Ag nuashonrú cuimhne…',
     catchingUpMemory: 'Ag breith suas ar an gcuimhne…',
     madeWithLove:
-      'Déanta le ❤️ ag <a href="https://joeljolly.vercel.app" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>',
+      'Déanta le ❤️ ag <a href="https://joeljolly.vercel.app?source=joaniumclassic" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>',
   },
   project: {
     open: 'Oscail',
@@ -458,7 +458,7 @@
     description: 'Do chúntóir AI pearsanta cliste, iontaofa, agus cairdiúil.',
     sponsorBtn: 'Urraigh ar GitHub',
     madeWithLove:
-      'Déanta le ❤️ ag <a href="https://joeljolly.vercel.app" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>',
+      'Déanta le ❤️ ag <a href="https://joeljolly.vercel.app?source=joaniumclassic" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>',
     downloading: 'Ag íoslódáil nuashonrú\u2026',
     updateReady: 'Nuashonrú réidh \u2014 suiteálfar ar dhúnadh',
   },

@@ -78,7 +78,7 @@
   },
   "devDependencies": {
     "clean-css": "5.3.3",
-    "electron": "45.7.0",
+    "electron": "45.8.2",
     "electron-builder": "^26.18.0",
     "eslint": "10.17.0",
     "eslint-plugin-unused-imports": "4.4.1",

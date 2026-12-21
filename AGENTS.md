@@ -22,12 +22,12 @@ Check the root `package.json` for current versions and workspace definitions.
 ## Project Layout
 
 ```text
-App.js                  Electron entry point
-Core/Electron/          Main process (IPC, window management, lifecycle)
+App.js                  Electron main-process entry point and lifecycle
+Core/Electron/          Preload bridge (Bridge/Preload.js)
 Packages/
   Capabilities/         Low-level capability modules (tools, integrations)
   Features/             High-level feature modules (chat, agents, automations)
-  Main/                 Main-process packages
+  Main/                 Main-process boot, window management, IPC, and services
   Modals/               Modal UI components
   Pages/                Renderer pages
   Renderer/             Renderer-side shared utilities
@@ -66,9 +66,9 @@ dist/                   Generated build output (gitignored, do not edit)
 - **Vanilla JavaScript** — do not add TypeScript files or `tsconfig.json`.
 - **Node.js ≥ 24** — prefer native APIs such as `fetch`, `node:crypto`, and `node:fs/promises` over polyfills. Top-level await is available.
 - **npm workspaces** — run `npm install` from the root only. Keep npm as the package manager and avoid introducing pnpm or Yarn.
-- Electron main process lives in `Core/Electron/`; renderer code lives under `Packages/`.
-- IPC channels are defined in the capability/feature that owns them.
-- All user data is stored locally (local-first); no telemetry or remote sync by default.
+- Define IPC channels in the capability or feature that owns them. Keep renderer code under `Packages/` and expose IPC through `Core/Electron/Bridge/Preload.js`.
+- Keep user data local. Do not introduce telemetry or cloud sync.
+- Use `Packages/Main/Core/Paths.js` for state paths. Development uses the repository root and packaged builds use Electron's `userData` directory.
 
 ## Common Commands
 
@@ -78,7 +78,7 @@ npm run dev            # Launch with --dev flag (DevTools enabled)
 npm run build          # Full production build via electron-builder
 npm run format         # Prettier format all files
 npm run lint           # ESLint check
-npx jest               # Run tests
+npx jest               # Run Jest (reports no tests found until tests are added)
 npm run packages:audit # Audit workspace package dependencies
 npm run version:date   # Bump the version using the date
 ```
@@ -89,5 +89,5 @@ npm run version:date   # Bump the version using the date
 2. **IPC is the bridge** — main ↔ renderer communication must go through IPC; no direct `require` of main-process modules in the renderer.
 3. **Minimal surface** — each Capability/Feature should export only what it declares in its own `package.json` `exports` field.
 4. **No bundler** — the project uses raw Electron loading, not webpack/vite. Keep files loadable as-is.
-5. **Formatting** — run `npm run format` before committing. Husky + lint-staged enforces this on commit.
-6. **Tests** — Jest is the test runner. Test files live alongside the code they test (`*.test.js`).
+5. **Formatting** — run `npm run format` before committing. The Husky hook runs lint-staged on matching staged files.
+6. **Tests** — place new Jest tests alongside the code they test as `*.test.js`.

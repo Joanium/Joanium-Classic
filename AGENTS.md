@@ -1,14 +1,27 @@
 # Joanium Classic — Agent Context
 
+This is the shared guide for coding agents. Update project instructions here.
+Keep tool-specific files limited to imports, links, and settings for that tool.
+
 Joanium Classic is a **local-first AI desktop assistant** built on Electron (Node.js ≥ 24).
 It supports multi-model chat, automations, scheduled agents, MCP, personas, skills,
-and real integrations with Anthropic, OpenAI, Gemini, Ollama, Gmail, GitHub, and more.
+and integrations with Gmail and GitHub. Model providers include Anthropic,
+OpenAI, Gemini, Ollama, and other OpenAI-compatible APIs.
+
+## Tooling
+
+Check the root `package.json` for current versions and workspace definitions.
+
+- ESLint with `eslint-plugin-unused-imports`, Prettier, Husky, and lint-staged handle code quality.
+- Jest runs tests. electron-builder packages releases and electron-updater handles updates.
+- xterm.js powers the terminal. Document and archive libraries include ExcelJS,
+  JSZip, Mammoth, and pdf-parse.
 
 ---
 
 ## Project Layout
 
-```
+```text
 App.js                  Electron entry point
 Core/Electron/          Main process (IPC, window management, lifecycle)
 Packages/
@@ -24,12 +37,12 @@ Data/                   Persistent local data (SQLite, JSON stores)
 Skills/                 Packaged skill definitions
 Personas/               Persona definitions and prompts
 SystemInstructions/     System prompt templates
-Instructions/           Runtime instruction sets
-Memories/               Memory store for agents
+Instructions/           Runtime instruction sets (gitignored)
+Memories/               Memory store for agents (gitignored)
 Assets/                 Icons, images, static assets
 Scripts/                Build, version, audit scripts
 Docs/                   Developer documentation
-dist/                   Build output (not committed)
+dist/                   Generated build output (gitignored, do not edit)
 ```
 
 ## Path Aliases (package.json `imports`)
@@ -49,10 +62,10 @@ dist/                   Build output (not committed)
 
 ## Key Conventions
 
-- **Pure ESM** (`"type": "module"` in package.json). Always use `import`/`export`.
-- **No TypeScript** — vanilla JS throughout.
-- **Node.js ≥ 24** — modern APIs (native `fetch`, top-level await, etc.) are available.
-- **npm workspaces** — run `npm install` from the root; never `cd` into packages to install.
+- **Pure ESM** (`"type": "module"` in package.json). Use `import`/`export`. Keep `require()` confined to explicitly documented legacy CommonJS contexts.
+- **Vanilla JavaScript** — do not add TypeScript files or `tsconfig.json`.
+- **Node.js ≥ 24** — prefer native APIs such as `fetch`, `node:crypto`, and `node:fs/promises` over polyfills. Top-level await is available.
+- **npm workspaces** — run `npm install` from the root only. Keep npm as the package manager and avoid introducing pnpm or Yarn.
 - Electron main process lives in `Core/Electron/`; renderer code lives under `Packages/`.
 - IPC channels are defined in the capability/feature that owns them.
 - All user data is stored locally (local-first); no telemetry or remote sync by default.
@@ -65,7 +78,9 @@ npm run dev            # Launch with --dev flag (DevTools enabled)
 npm run build          # Full production build via electron-builder
 npm run format         # Prettier format all files
 npm run lint           # ESLint check
+npx jest               # Run tests
 npm run packages:audit # Audit workspace package dependencies
+npm run version:date   # Bump the version using the date
 ```
 
 ## Coding Guidelines for Agents

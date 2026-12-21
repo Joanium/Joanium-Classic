@@ -1,0 +1,3 @@
+# Joanium Classic
+
+@./AGENTS.md

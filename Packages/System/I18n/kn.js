@@ -32,7 +32,7 @@
     updatingMemory: 'ಮೆಮೊರಿ ಅಪ್‌ಡೇಟ್ ಆಗುತ್ತಿದೆ…',
     catchingUpMemory: 'ಮೆಮೊರಿ ಹಿಡಿದುಕೊಳ್ಳುತ್ತಿದೆ…',
     madeWithLove:
-      'Made with ❤️ by <a href="https://joeljolly.vercel.app?source=joaniumclassic" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>',
+      'Made with ❤️ by <a href="https://joeljolly.com?source=joaniumclassic" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>',
   },
   project: {
     open: 'ತೆರೆಯಿರಿ',
@@ -53,14 +53,12 @@
   },
   prompts: {
     reviewCode: 'ಕೆಲವು ಕೋಡ್ ಪರಿಶೀಲಿಸಿ',
-    reviewCodePrompt:
-      'ನಾನು ಹಂಚಿಕೊಳ್ಳುವ ಕೋಡ್ ಅಥವಾ ವಿಧಾನವನ್ನು ಪರಿಶೀಲಿಸಿ ಮತ್ತು ಮೇಲ್ಮಟ್ಟ 3 ಸುಧಾರಣೆಗಳನ್ನು ತೋರಿಸಿ.',
+    reviewCodePrompt: 'ನಾನು ಹಂಚಿಕೊಳ್ಳುವ ಕೋಡ್ ಅಥವಾ ವಿಧಾನವನ್ನು ಪರಿಶೀಲಿಸಿ ಮತ್ತು ಮೇಲ್ಮಟ್ಟ 3 ಸುಧಾರಣೆಗಳನ್ನು ತೋರಿಸಿ.',
     debugIssue: 'ಸಮಸ್ಯೆ ಡೀಬಗ್ ಮಾಡಿ',
     debugIssuePrompt:
       'ಸಮಸ್ಯೆ ಡೀಬಗ್ ಮಾಡಲು ಸಹಾಯ ಮಾಡಿ. ಅಗತ್ಯವಿರುವ ಕೋಡ್, ಲಾಗ್‌ಗಳು ಅಥವಾ ದೋಷ ಸಂದೇಶ ಕೇಳಿ ಮತ್ತು ಹಂತ-ಹಂತವಾಗಿ ಮಾರ್ಗದರ್ಶನ ಮಾಡಿ.',
     planFeature: 'ಫೀಚರ್ ಯೋಜಿಸಿ',
-    planFeaturePrompt:
-      'ಮೈಲಿಗಲ್ಲುಗಳು, ಅಪಾಯಗಳು ಮತ್ತು ಸ್ಪಷ್ಟ ಅನುಷ್ಠಾನ ಕ್ರಮದೊಂದಿಗೆ ಹೊಸ ಫೀಚರ್ ಯೋಜಿಸಲು ಸಹಾಯ ಮಾಡಿ.',
+    planFeaturePrompt: 'ಮೈಲಿಗಲ್ಲುಗಳು, ಅಪಾಯಗಳು ಮತ್ತು ಸ್ಪಷ್ಟ ಅನುಷ್ಠಾನ ಕ್ರಮದೊಂದಿಗೆ ಹೊಸ ಫೀಚರ್ ಯೋಜಿಸಲು ಸಹಾಯ ಮಾಡಿ.',
     generateStarter: 'ಸ್ಟಾರ್ಟರ್ ಕೋಡ್ ಉತ್ಪಾದಿಸಿ',
     generateStarterPrompt:
       'ನಾನು ನಿರ್ಮಿಸಲು ಬಯಸುವ ಸ್ಟಾರ್ಟರ್ ಕೋಡ್ ಉತ್ಪಾದಿಸಿ ಮತ್ತು ಯಾವ ಫೈಲ್‌ಗಳನ್ನು ರಚಿಸಬೇಕು ಎಂದು ತಿಳಿಸಿ.',
@@ -70,20 +68,17 @@
     debugWorkspace: 'ಈ ವರ್ಕ್‌ಸ್ಪೇಸ್ ಡೀಬಗ್ ಮಾಡಿ',
     whatBuild: 'ನಾನು ಏನು ನಿರ್ಮಿಸಬೇಕು?',
     whatBuildPrompt: '{scope} ಆಧಾರದ ಮೇಲೆ ಮುಂದೆ ಏನು ಮಾಡಬೇಕು ಎಂಬ ಕೇಂದ್ರೀಕೃತ ಪಟ್ಟಿ ಬರೆಯಿರಿ.',
-    reviewScopePrompt:
-      '{scope} ಸಾರಾಂಶ ಮಾಡಿ ಮತ್ತು ನಾನು ಮುಂದೆ ಸುಧಾರಿಸಬೇಕಾದ ಮೇಲ್ಮಟ್ಟ 3 ವಿಷಯಗಳನ್ನು ತೋರಿಸಿ.',
+    reviewScopePrompt: '{scope} ಸಾರಾಂಶ ಮಾಡಿ ಮತ್ತು ನಾನು ಮುಂದೆ ಸುಧಾರಿಸಬೇಕಾದ ಮೇಲ್ಮಟ್ಟ 3 ವಿಷಯಗಳನ್ನು ತೋರಿಸಿ.',
     debugScopePrompt:
       '{scope} ನಲ್ಲಿ ಸಮಸ್ಯೆ ಡೀಬಗ್ ಮಾಡಲು ಸಹಾಯ ಮಾಡಿ. ಅಗತ್ಯ ಫೈಲ್‌ಗಳು ಕೇಳಿ ಮತ್ತು ಹಂತ-ಹಂತವಾಗಿ ಮಾರ್ಗದರ್ಶನ ಮಾಡಿ.',
-    planScopePrompt:
-      'ಮೈಲಿಗಲ್ಲುಗಳು, ಅಪಾಯಗಳು ಮತ್ತು ಸ್ಪಷ್ಟ ಅನುಷ್ಠಾನ ಕ್ರಮದೊಂದಿಗೆ {scope} ನ ಮುಂದಿನ ಫೀಚರ್ ಯೋಜಿಸಿ.',
+    planScopePrompt: 'ಮೈಲಿಗಲ್ಲುಗಳು, ಅಪಾಯಗಳು ಮತ್ತು ಸ್ಪಷ್ಟ ಅನುಷ್ಠಾನ ಕ್ರಮದೊಂದಿಗೆ {scope} ನ ಮುಂದಿನ ಫೀಚರ್ ಯೋಜಿಸಿ.',
     thisWorkspace: 'ಈ ವರ್ಕ್‌ಸ್ಪೇಸ್',
     theProject: '"{name}" ಯೋಜನೆ',
   },
   browser: {
     eyebrow: 'ಲೈವ್ ಬ್ರೌಸರ್',
     title: 'ಅಂತರ್ನಿರ್ಮಿತ ಬ್ರೌಸರ್',
-    urlPlaceholder:
-      'Joanium ನ್ಯಾವಿಗೇಟ್ ಮಾಡಲು ಪ್ರಾರಂಭಿಸಿದ ನಂತರ AI ಬ್ರೌಸರ್ ಚಟುವಟಿಕೆ ಇಲ್ಲಿ ಕಾಣಿಸುತ್ತದೆ.',
+    urlPlaceholder: 'Joanium ನ್ಯಾವಿಗೇಟ್ ಮಾಡಲು ಪ್ರಾರಂಭಿಸಿದ ನಂತರ AI ಬ್ರೌಸರ್ ಚಟುವಟಿಕೆ ಇಲ್ಲಿ ಕಾಣಿಸುತ್ತದೆ.',
     emptyTitle: 'AI ಬ್ರೌಸರ್ ಲೈವ್ ಆಗಿ ಕೆಲಸ ಮಾಡುವುದನ್ನು ನೋಡಿ',
     emptyCopy:
       'Joanium ಅನ್ನು ಸೈಟ್ ತೆರೆಯಲು, ಹುಡುಕಲು, ಆಯ್ಕೆಗಳನ್ನು ಹೋಲಿಸಲು ಅಥವಾ ಫಾರ್ಮ್ ತುಂಬಲು ಕೇಳಿ ಮತ್ತು ಲೈವ್ ಪೇಜ್ ಇಲ್ಲಿ ಕಾಣಿಸುತ್ತದೆ.',
@@ -121,8 +116,7 @@
     channelsPanelDesc:
       'WhatsApp ಮತ್ತು Telegram ಸಂಪರ್ಕಿಸಿ. ಯಾರಾದರೂ ಸಂದೇಶ ಕಳುಹಿಸಿದಾಗ, AI ನಿಮ್ಮ ಪರವಾಗಿ ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಪ್ರತ್ಯುತ್ತರಿಸುತ್ತದೆ.',
     securityPanelTitle: 'ಭದ್ರತೆ',
-    securityPanelDesc:
-      'Joanium ಗೆ ಪ್ರವೇಶವನ್ನು ರಕ್ಷಿಸಿ ಮತ್ತು ಆಪ್ ಯಾವಾಗ ತಾನೇ ಲಾಕ್ ಆಗಬೇಕು ಎಂಬುದನ್ನು ನಿಯಂತ್ರಿಸಿ.',
+    securityPanelDesc: 'Joanium ಗೆ ಪ್ರವೇಶವನ್ನು ರಕ್ಷಿಸಿ ಮತ್ತು ಆಪ್ ಯಾವಾಗ ತಾನೇ ಲಾಕ್ ಆಗಬೇಕು ಎಂಬುದನ್ನು ನಿಯಂತ್ರಿಸಿ.',
     appPanelTitle: 'ಆ್ಯಪ್',
     appPanelDesc: 'Joanium ಗಾಗಿ ಸಿಸ್ಟಮ್-ಮಟ್ಟದ ನಡವಳಿಕೆ.',
     shortcutsPanelTitle: 'ಶಾರ್ಟ್‌ಕಟ್‌ಗಳು',
@@ -143,8 +137,7 @@
     appLanguageHint: 'ಆ್ಯಪ್ ಉದ್ದಕ್ಕೂ ಮತ್ತು ನಿಮಗೆ ಪ್ರತ್ಯುತ್ತರಿಸುವಾಗ AI ಬಳಸುವ ಭಾಷೆ.',
     dangerZone: 'ಅಪಾಯದ ವಲಯ',
     resetApp: 'ಆ್ಯಪ್ ರೀಸೆಟ್ ಮಾಡಿ',
-    resetAppHint:
-      'ಎಲ್ಲ ಚಾಟ್‌ಗಳು, ಈವೆಂಟ್‌ಗಳು, API ಕೀಗಳು, ಮೆಮೊರಿ ಮತ್ತು ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಶಾಶ್ವತವಾಗಿ ತೆರವುಗೊಳಿಸುತ್ತದೆ.',
+    resetAppHint: 'ಎಲ್ಲ ಚಾಟ್‌ಗಳು, ಈವೆಂಟ್‌ಗಳು, API ಕೀಗಳು, ಮೆಮೊರಿ ಮತ್ತು ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಶಾಶ್ವತವಾಗಿ ತೆರವುಗೊಳಿಸುತ್ತದೆ.',
     resetAppWarning: 'ಈ ಕ್ರಿಯೆ ವಿನಾಶಕಾರಿ ಮತ್ತು ಹಿಂದಿರುಗಿಸಲಾಗದು.',
     saveChanges: 'ಬದಲಾವಣೆಗಳನ್ನು ಉಳಿಸಿ',
     saveProviderChanges: 'ಪ್ರೊವೈಡರ್ ಬದಲಾವಣೆಗಳನ್ನು ಉಳಿಸಿ',
@@ -195,8 +188,7 @@
   },
   projects: {
     modalTitle: 'ಯೋಜನೆಗಳು',
-    modalSubtitle:
-      'ಸ್ಥಳೀಯ ಫೋಲ್ಡರ್ ಮತ್ತು AI ಯಾವಾಗಲೂ ನೆನಪಿಟ್ಟುಕೊಳ್ಳಬೇಕಾದ ಯೋಜನೆ ಸಂದರ್ಭವನ್ನು ಪಿನ್ ಮಾಡಿ.',
+    modalSubtitle: 'ಸ್ಥಳೀಯ ಫೋಲ್ಡರ್ ಮತ್ತು AI ಯಾವಾಗಲೂ ನೆನಪಿಟ್ಟುಕೊಳ್ಳಬೇಕಾದ ಯೋಜನೆ ಸಂದರ್ಭವನ್ನು ಪಿನ್ ಮಾಡಿ.',
     closeLabel: 'ಯೋಜನೆಗಳು ಮುಚ್ಚಿ',
     createTitle: 'ಯೋಜನೆ ರಚಿಸಿ',
     createDesc: 'ಸ್ಥಳೀಯ ಡೈರೆಕ್ಟರಿ ಈ ಯೋಜನೆಯ ಪ್ರತಿ ಚಾಟ್‌ಗೆ ಡಿಫಾಲ್ಟ್ ವರ್ಕ್‌ಸ್ಪೇಸ್ ಆಗಿದೆ.',
@@ -284,10 +276,8 @@
     searchPlaceholder: 'ಕೌಶಲ್ಯಗಳನ್ನು ಹುಡುಕಿ...',
     badge: 'ಕೌಶಲ್ಯ',
     cancel: 'ರದ್ದುಮಾಡಿ',
-    enableAllBody:
-      'ಇದು ಎಲ್ಲ {count} ಕೌಶಲ್ಯಗಳನ್ನು ಸಕ್ರಿಯಗೊಳಿಸುತ್ತದೆ ಮತ್ತು ಪ್ರತಿ AI ಸಂಭಾಷಣೆಯಲ್ಲಿ ಇಂಜೆಕ್ಟ್ ಮಾಡುತ್ತದೆ.',
-    disableAllBody:
-      'ಇದು ಎಲ್ಲ {count} ಸಕ್ರಿಯ ಕೌಶಲ್ಯಗಳನ್ನು ನಿಷ್ಕ್ರಿಯಗೊಳಿಸುತ್ತದೆ. AI ಅವುಗಳನ್ನು ಇನ್ನು ಬಳಸುವುದಿಲ್ಲ.',
+    enableAllBody: 'ಇದು ಎಲ್ಲ {count} ಕೌಶಲ್ಯಗಳನ್ನು ಸಕ್ರಿಯಗೊಳಿಸುತ್ತದೆ ಮತ್ತು ಪ್ರತಿ AI ಸಂಭಾಷಣೆಯಲ್ಲಿ ಇಂಜೆಕ್ಟ್ ಮಾಡುತ್ತದೆ.',
+    disableAllBody: 'ಇದು ಎಲ್ಲ {count} ಸಕ್ರಿಯ ಕೌಶಲ್ಯಗಳನ್ನು ನಿಷ್ಕ್ರಿಯಗೊಳಿಸುತ್ತದೆ. AI ಅವುಗಳನ್ನು ಇನ್ನು ಬಳಸುವುದಿಲ್ಲ.',
   },
   personas: {
     title: 'ಪರ್ಸೋನಾಗಳು',
@@ -332,8 +322,7 @@
     installSuccess: 'ಯಶಸ್ವಿಯಾಗಿ ಸ್ಥಾಪಿಸಲಾಗಿದೆ. ಇದು ಈಗ ನಿಮ್ಮ ಸ್ಥಳೀಯ ಗ್ರಂಥಾಲಯದಲ್ಲಿ ಲಭ್ಯವಿದೆ.',
     installFailed: 'ಸ್ಥಾಪನೆ ವಿಫಲವಾಗಿದೆ.',
     nothingTitle: 'ತೋರಿಸಲು ಏನೂ ಇಲ್ಲ',
-    nothingCopy:
-      'ವಿಶಾಲ ಹುಡುಕಾಟ ಪ್ರಯತ್ನಿಸಿ, ಫಿಲ್ಟರ್‌ಗಳನ್ನು ಬದಲಿಸಿ, ಅಥವಾ ಮಾರ್ಕೆಟ್‌ಪ್ಲೇಸ್ ಲೋಡ್ ಆದ ನಂತರ ಮರಳಿ ಬನ್ನಿ.',
+    nothingCopy: 'ವಿಶಾಲ ಹುಡುಕಾಟ ಪ್ರಯತ್ನಿಸಿ, ಫಿಲ್ಟರ್‌ಗಳನ್ನು ಬದಲಿಸಿ, ಅಥವಾ ಮಾರ್ಕೆಟ್‌ಪ್ಲೇಸ್ ಲೋಡ್ ಆದ ನಂತರ ಮರಳಿ ಬನ್ನಿ.',
     searchPlaceholder: 'ಮಾರ್ಕೆಟ್‌ಪ್ಲೇಸ್ ಹುಡುಕಿ...',
     sort: 'ವರ್ಗೀಕರಿಸಿ',
     installingItem: 'ನಿಮ್ಮ ಸ್ಥಳೀಯ ಗ್ರಂಥಾಲಯದಲ್ಲಿ ಸ್ಥಾಪಿಸುತ್ತಿದ್ದೇವೆ...',
@@ -394,13 +383,11 @@
     insightTopSpendingTitle: 'ಹೆಚ್ಚು ಖರ್ಚು ಮಾಡುವ ಪ್ರೊವೈಡರ್',
     insightVerbosityTitle: 'ಪ್ರತಿಕ್ರಿಯೆ ವಿಸ್ತರಣೆ',
     insightTopModelText: '<strong>{model}</strong> {calls} ಮತ್ತು {tokens} ಟೋಕನ್‌ಗಳೊಂದಿಗೆ.',
-    insightPeakHourText:
-      'ನೀವು <strong>{hour}</strong> ನಲ್ಲಿ ಹೆಚ್ಚು ಚಾಟ್ ಮಾಡುತ್ತೀರಿ — ಈ ಅವಧಿಯಲ್ಲಿ {calls}.',
+    insightPeakHourText: 'ನೀವು <strong>{hour}</strong> ನಲ್ಲಿ ಹೆಚ್ಚು ಚಾಟ್ ಮಾಡುತ್ತೀರಿ — ಈ ಅವಧಿಯಲ್ಲಿ {calls}.',
     insightBusiestDayText: '<strong>{day}</strong> {calls} ಮತ್ತು {tokens} ಟೋಕನ್‌ಗಳೊಂದಿಗೆ.',
     insightTokenRatioText: '{outputPct}% ಔಟ್‌ಪುಟ್, {inputPct}% ಇನ್‌ಪುಟ್. {verdict}',
     insightOutputHeavy: 'ಔಟ್‌ಪುಟ್-ಭಾರ — AI ತುಂಬಾ ಬರೆಯುತ್ತಿದೆ.',
-    insightInputHeavy:
-      'ಇನ್‌ಪುಟ್-ಭಾರ — ನೀವು ದೀರ್ಘ ಪ್ರಾಂಪ್ಟ್‌ಗಳು ಅಥವಾ ದಾಖಲೆಗಳನ್ನು ಕಳುಹಿಸುತ್ತಿದ್ದೀರಿ.',
+    insightInputHeavy: 'ಇನ್‌ಪುಟ್-ಭಾರ — ನೀವು ದೀರ್ಘ ಪ್ರಾಂಪ್ಟ್‌ಗಳು ಅಥವಾ ದಾಖಲೆಗಳನ್ನು ಕಳುಹಿಸುತ್ತಿದ್ದೀರಿ.',
     insightBalanced: 'ಇನ್‌ಪುಟ್ ಮತ್ತು ಔಟ್‌ಪುಟ್ ಟೋಕನ್‌ಗಳ ಸಮತೋಲಿತ ಮಿಶ್ರಣ.',
     insightHighestCostText: '<strong>{model}</strong> ಈ ಅವಧಿಯಲ್ಲಿ {cost} ವೆಚ್ಚ ಆಗಿದೆ.',
     insightAvgTokensText: 'ಸರಾಸರಿ <strong>{tokens}</strong> ಟೋಕನ್‌ಗಳು. {verdict}',
@@ -443,8 +430,7 @@
     noActivity: 'ಇನ್ನೂ ಚಟುವಟಿಕೆ ಇಲ್ಲ — ಚಾಟ್ ಪ್ರಾರಂಭಿಸಿ!',
     noProviderData: 'ಇನ್ನೂ ಪ್ರೊವೈಡರ್ ಡೇಟಾ ಇಲ್ಲ',
     noUsageData: 'ಇನ್ನೂ ಬಳಕೆ ಡೇಟಾ ಇಲ್ಲ',
-    noUsageDataSub:
-      'ಚಾಟ್ ಪ್ರಾರಂಭಿಸಿ ಮತ್ತು ನಿಮ್ಮ ಟೋಕನ್ ಬಳಕೆ ರಿಯಲ್ ಟೈಮ್‌ನಲ್ಲಿ ಇಲ್ಲಿ ಕಾಣಿಸಿಕೊಳ್ಳುತ್ತದೆ.',
+    noUsageDataSub: 'ಚಾಟ್ ಪ್ರಾರಂಭಿಸಿ ಮತ್ತು ನಿಮ್ಮ ಟೋಕನ್ ಬಳಕೆ ರಿಯಲ್ ಟೈಮ್‌ನಲ್ಲಿ ಇಲ್ಲಿ ಕಾಣಿಸಿಕೊಳ್ಳುತ್ತದೆ.',
     activityMeta: 'ಕೊನೆ {n} ಕರೆಗಳು',
     costShareOfTotal: 'ಒಟ್ಟಿನ {share}%',
   },
@@ -453,7 +439,7 @@
     description: 'ನಿಮ್ಮ ಸ್ಮಾರ್ಟ್, ವಿಶ್ವಾಸಾರ್ಹ ಮತ್ತು ಸ್ನೇಹಪರ ವೈಯಕ್ತಿಕ AI ಸಹಾಯಕ.',
     sponsorBtn: 'GitHub ನಲ್ಲಿ ಪ್ರಾಯೋಜಿಸಿ',
     madeWithLove:
-      'Made with ❤️ by <a href="https://joeljolly.vercel.app?source=joaniumclassic" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>',
+      'Made with ❤️ by <a href="https://joeljolly.com?source=joaniumclassic" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>',
     downloading: 'ಅಪ್‌ಡೇಟ್ ಡೌನ್‌ಲೋಡ್ ಆಗುತ್ತಿದೆ\u2026',
     updateReady: 'ಅಪ್‌ಡೇಟ್ ಸಿದ್ಧ \u2014 ತೊರೆದ ನಂತರ ಸ್ಥಾಪಿಸಲ್ಪಡುತ್ತದೆ',
   },
@@ -463,8 +449,7 @@
   },
   events: {
     live: 'ಲೈವ್',
-    description:
-      'ಪ್ರತಿ ಆಟೊಮೇಷನ್, ಏಜೆಂಟ್ ಮತ್ತು ಚಾನೆಲ್ ಸಂವಹನದ ರಿಯಲ್-ಟೈಮ್ ಲಾಗ್ — ಯಶಸ್ಸುಗಳು, ವಿಫಲತೆಗಳು ಮತ್ತು ಏನಾಯಿತು.',
+    description: 'ಪ್ರತಿ ಆಟೊಮೇಷನ್, ಏಜೆಂಟ್ ಮತ್ತು ಚಾನೆಲ್ ಸಂವಹನದ ರಿಯಲ್-ಟೈಮ್ ಲಾಗ್ — ಯಶಸ್ಸುಗಳು, ವಿಫಲತೆಗಳು ಮತ್ತು ಏನಾಯಿತು.',
     filterAll: 'ಎಲ್ಲ',
     filterChannels: 'ಚಾನೆಲ್‌ಗಳು',
     filterErrors: 'ದೋಷಗಳು',
@@ -492,8 +477,7 @@
     newTemplate: 'ಹೊಸ ಟೆಂಪ್ಲೇಟ್',
     eyebrow: 'ಟೆಂಪ್ಲೇಟ್',
     noTemplatesYet: 'ಇನ್ನೂ ಟೆಂಪ್ಲೇಟ್‌ಗಳಿಲ್ಲ',
-    noTemplatesDesc:
-      'ಮರುಬಳಕೆ ಮಾಡಬಹುದಾದ /slash ಪ್ರಾಂಪ್ಟ್ ಟ್ರಿಗರ್ ಉಳಿಸಲು ನಿಮ್ಮ ಮೊದಲ ಟೆಂಪ್ಲೇಟ್ ರಚಿಸಿ.',
+    noTemplatesDesc: 'ಮರುಬಳಕೆ ಮಾಡಬಹುದಾದ /slash ಪ್ರಾಂಪ್ಟ್ ಟ್ರಿಗರ್ ಉಳಿಸಲು ನಿಮ್ಮ ಮೊದಲ ಟೆಂಪ್ಲೇಟ್ ರಚಿಸಿ.',
     createFirst: 'ನಿಮ್ಮ ಮೊದಲ ಟೆಂಪ್ಲೇಟ್ ರಚಿಸಿ',
     searchPlaceholder: 'slash ಟ್ರಿಗರ್‌ಗಳನ್ನು ಹುಡುಕಿ...',
     triggerLabel: 'Slash ಟ್ರಿಗರ್',

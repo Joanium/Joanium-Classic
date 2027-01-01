@@ -25,15 +25,14 @@
     incognito: 'மறைவிடை பயன்முறை (உரையாடல்கள் சேமிக்கப்படாது)',
     incognitoActive: 'மறைவிடை பயன்முறை இயக்கத்தில் — உரையாடல்கள் சேமிக்கப்படவில்லை',
     private: 'தனிப்பட்ட',
-    incognitoDesc:
-      'இந்த அமர்வு தனிப்பட்டது — உங்கள் உரையாடல் சேமிக்கப்படாது அல்லது நினைவில் வைக்கப்படாது.',
+    incognitoDesc: 'இந்த அமர்வு தனிப்பட்டது — உங்கள் உரையாடல் சேமிக்கப்படாது அல்லது நினைவில் வைக்கப்படாது.',
     dropFiles: 'இணைக்க கோப்புகளை விடுங்கள்',
     welcome: 'வரவேற்கிறோம்',
     askAnything: 'எதையும் கேளுங்கள்.',
     updatingMemory: 'நினைவகத்தை புதுப்பிக்கிறது…',
     catchingUpMemory: 'நினைவகத்தை புதுப்பிக்கிறது…',
     madeWithLove:
-      '❤️ கொண்டு உருவாக்கப்பட்டது: <a href="https://joeljolly.vercel.app?source=joaniumclassic" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>',
+      '❤️ கொண்டு உருவாக்கப்பட்டது: <a href="https://joeljolly.com?source=joaniumclassic" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>',
   },
   project: {
     open: 'திற',
@@ -72,8 +71,7 @@
     whatBuild: 'நான் என்ன கட்டமைக்க வேண்டும்?',
     whatBuildPrompt:
       '{scope} அடிப்படையில் அடுத்து எதில் பணியாற்ற வேண்டும் என்று கவனமான செய்-பட்டியல் எழுதுங்கள்.',
-    reviewScopePrompt:
-      '{scope}-ஐ சுருக்கி அடுத்து மேம்படுத்த வேண்டிய சிறந்த 3 விஷயங்களை சுட்டிக்காட்டுங்கள்.',
+    reviewScopePrompt: '{scope}-ஐ சுருக்கி அடுத்து மேம்படுத்த வேண்டிய சிறந்த 3 விஷயங்களை சுட்டிக்காட்டுங்கள்.',
     debugScopePrompt:
       '{scope}-இல் உள்ள சிக்கலை பிழைதிருத்தம் செய்ய உதவுங்கள். தேவையான கோப்புகளை கேளுங்கள் மற்றும் படிப்படியாக வழிகாட்டுங்கள்.',
     planScopePrompt:
@@ -106,8 +104,7 @@
     nameLabel: 'பெயர்',
     namePlaceholder: 'உங்கள் பெயர்',
     memoryLabel: 'பின் செய்யப்பட்ட நினைவகம்',
-    memoryPlaceholder:
-      'உங்கள் உரையாடலுக்கு தேவைப்படும்போது AI படிக்கக்கூடிய நிரந்தர தனிப்பட்ட குறிப்புகள்.',
+    memoryPlaceholder: 'உங்கள் உரையாடலுக்கு தேவைப்படும்போது AI படிக்கக்கூடிய நிரந்தர தனிப்பட்ட குறிப்புகள்.',
     instructionsLabel: 'தனிப்பயன் வழிமுறைகள்',
     instructionsPlaceholder: 'AI-க்கான தொனி, நடை அல்லது நடத்தை வழிமுறைகள்.',
     providersPanelTitle: 'AI வழங்குநர்கள்',
@@ -142,8 +139,7 @@
     autoLockAfterInactivityHint:
       'தேர்ந்தெடுக்கப்பட்ட நேரம் வரை பயன்பாட்டில் செயல்பாடு இல்லையெனில் தானாக பூட்டு திரைக்குத் திரும்பும்.',
     appLanguage: 'பயன்பாட்டு மொழி',
-    appLanguageHint:
-      'பயன்பாடு முழுவதும் மற்றும் AI உங்களுக்கு பதில் அளிக்கும்போது பயன்படுத்தும் மொழி.',
+    appLanguageHint: 'பயன்பாடு முழுவதும் மற்றும் AI உங்களுக்கு பதில் அளிக்கும்போது பயன்படுத்தும் மொழி.',
     dangerZone: 'ஆபத்தான பகுதி',
     resetApp: 'பயன்பாட்டை மீட்டமை',
     resetAppHint:
@@ -187,8 +183,7 @@
     closeLabel: 'நூலகத்தை மூடு',
     searchPlaceholder: 'உரையாடல்களை தேடு\u2026',
     noMatching: 'பொருந்தும் உரையாடல்கள் இல்லை',
-    noChatsProject:
-      'இந்த திட்டத்திற்கு இன்னும் உரையாடல்கள் இல்லை.<br>இந்த பணியிடத்தில் உரையாடலை தொடங்கவும்.',
+    noChatsProject: 'இந்த திட்டத்திற்கு இன்னும் உரையாடல்கள் இல்லை.<br>இந்த பணியிடத்தில் உரையாடலை தொடங்கவும்.',
     noChats: 'இன்னும் உரையாடல்கள் இல்லை.<br>உரையாடலை தொடங்கவும்!',
     couldNotLoad: 'உரையாடல்களை ஏற்ற முடியவில்லை',
     pinned: 'பின் செய்யப்பட்டது',
@@ -203,8 +198,7 @@
       'ஒரு உள்ளூர் கோப்புறையை பின் செய்து AI எப்போதும் நினைவில் வைக்க வேண்டிய திட்ட சூழலை அமைக்கவும்.',
     closeLabel: 'திட்டங்களை மூடு',
     createTitle: 'திட்டம் உருவாக்கு',
-    createDesc:
-      'உள்ளூர் கோப்பகம் இந்த திட்டத்தில் ஒவ்வொரு உரையாடலுக்கும் இயல்புநிலை பணியிடமாக இருக்கும்.',
+    createDesc: 'உள்ளூர் கோப்பகம் இந்த திட்டத்தில் ஒவ்வொரு உரையாடலுக்கும் இயல்புநிலை பணியிடமாக இருக்கும்.',
     nameLabel: 'திட்டத்தின் பெயர்',
     namePlaceholder: 'என் திட்டம்',
     dirLabel: 'உள்ளூர் கோப்பகம்',
@@ -215,8 +209,7 @@
     createBtn: 'திட்டம் உருவாக்கு',
     savedTitle: 'சேமிக்கப்பட்ட திட்டங்கள்',
     savedDesc: 'அதன் பணியிடத்தை திறந்து உரையாடல்களை ஒன்றாக வைக்க திட்டத்தை தேர்ந்தெடுக்கவும்.',
-    empty:
-      'இன்னும் திட்டங்கள் இல்லை. கோப்புறை, குறிப்புகள் மற்றும் உரையாடல்களை ஒன்றாக வைக்க ஒன்றை உருவாக்கவும்.',
+    empty: 'இன்னும் திட்டங்கள் இல்லை. கோப்புறை, குறிப்புகள் மற்றும் உரையாடல்களை ஒன்றாக வைக்க ஒன்றை உருவாக்கவும்.',
     current: 'தற்போதைய',
     missingFolder: 'கோப்புறை காணப்படவில்லை',
     lastOpened: 'கடைசியாக திறந்தது {time}',
@@ -290,8 +283,7 @@
     searchPlaceholder: 'திறன்களை தேடு...',
     badge: 'திறன்',
     cancel: 'ரத்துசெய்',
-    enableAllBody:
-      'இது அனைத்து {count} திறன்களையும் செயல்படுத்தி ஒவ்வொரு AI உரையாடலிலும் சேர்க்கும்.',
+    enableAllBody: 'இது அனைத்து {count} திறன்களையும் செயல்படுத்தி ஒவ்வொரு AI உரையாடலிலும் சேர்க்கும்.',
     disableAllBody:
       'இது அனைத்து {count} செயலில் உள்ள திறன்களையும் செயலற்றதாக்கும். AI இனி அவற்றை பயன்படுத்தாது.',
   },
@@ -407,8 +399,7 @@
     insightBusiestDayText: '{calls} மற்றும் {tokens} டோக்கன்களுடன் <strong>{day}</strong>.',
     insightTokenRatioText: '{outputPct}% வெளியீடு, {inputPct}% உள்ளீடு. {verdict}',
     insightOutputHeavy: 'வெளியீடு கனமானது — AI நிறைய எழுதுகிறது.',
-    insightInputHeavy:
-      'உள்ளீடு கனமானது — நீங்கள் நீண்ட தூண்டுதல்கள் அல்லது ஆவணங்களை அனுப்புகிறீர்கள்.',
+    insightInputHeavy: 'உள்ளீடு கனமானது — நீங்கள் நீண்ட தூண்டுதல்கள் அல்லது ஆவணங்களை அனுப்புகிறீர்கள்.',
     insightBalanced: 'உள்ளீடு மற்றும் வெளியீடு டோக்கன்களின் சமநிலை கலவை.',
     insightHighestCostText: '<strong>{model}</strong> இந்த காலகட்டத்தில் {cost} செலவு செய்தது.',
     insightAvgTokensText: 'சராசரியாக <strong>{tokens}</strong> டோக்கன்கள். {verdict}',
@@ -422,8 +413,7 @@
     insightWeekendMoreText:
       'நீங்கள் <strong>{heavier}</strong>-ல் <strong>{ratio}x</strong> அதிகமாக AI பயன்படுத்துகிறீர்கள்.',
     insightWeekendStrictly: 'வார இறுதி பயன்பாடு இல்லை — முற்றிலும் வார நாள் பயனர்.',
-    insightWeekendOnly:
-      'வார இறுதி மட்டும் பயன்பாடு — நீங்கள் AI-ஐ சுதந்திர நேரத்திற்கு சேமிக்கிறீர்கள்.',
+    insightWeekendOnly: 'வார இறுதி மட்டும் பயன்பாடு — நீங்கள் AI-ஐ சுதந்திர நேரத்திற்கு சேமிக்கிறீர்கள்.',
     insightTopSpendingText:
       '<strong>{provider}</strong> {calls} முழுவதும் மொத்த செலவில் <strong>{share}%</strong> ({cost}) ஆகும்.',
     insightVerbosityText:
@@ -461,7 +451,7 @@
     description: 'உங்கள் புத்திசாலியான, நம்பகமான மற்றும் நட்பான தனிப்பட்ட AI உதவியாளர்.',
     sponsorBtn: 'GitHub-ல் நிதியுதவி செய்',
     madeWithLove:
-      '❤️ கொண்டு உருவாக்கப்பட்டது: <a href="https://joeljolly.vercel.app?source=joaniumclassic" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>',
+      '❤️ கொண்டு உருவாக்கப்பட்டது: <a href="https://joeljolly.com?source=joaniumclassic" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>',
     downloading: 'புதுப்பிப்பை பதிவிறக்குகிறது\u2026',
     updateReady: 'புதுப்பிப்பு தயார் \u2014 வெளியேறும்போது நிறுவப்படும்',
   },

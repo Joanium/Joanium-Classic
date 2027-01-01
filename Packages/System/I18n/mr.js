@@ -32,7 +32,7 @@
     updatingMemory: 'मेमरी अपडेट होत आहे…',
     catchingUpMemory: 'मेमरी अद्ययावत करत आहे…',
     madeWithLove:
-      '<a href="https://joeljolly.vercel.app?source=joaniumclassic" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a> यांनी ❤️ ने बनवले',
+      '<a href="https://joeljolly.com?source=joaniumclassic" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a> यांनी ❤️ ने बनवले',
   },
   project: {
     open: 'उघडा',
@@ -70,8 +70,7 @@
     debugWorkspace: 'हे कार्यक्षेत्र डीबग करा',
     whatBuild: 'मी काय तयार करावे?',
     whatBuildPrompt: '{scope} च्या आधारावर मी पुढे काय काम करावे याची केंद्रित टू-डू यादी लिहा.',
-    reviewScopePrompt:
-      '{scope} चा सारांश द्या आणि मी पुढे सुधारायला हव्या अशा शीर्ष ३ गोष्टी सांगा.',
+    reviewScopePrompt: '{scope} चा सारांश द्या आणि मी पुढे सुधारायला हव्या अशा शीर्ष ३ गोष्टी सांगा.',
     debugScopePrompt:
       '{scope} मधील एखादी समस्या डीबग करण्यात मला मदत करा. तुम्हाला आवश्यक असलेल्या फाइल्स मागवा आणि पायरीपायरी मार्गदर्शन करा.',
     planScopePrompt:
@@ -120,8 +119,7 @@
     channelsPanelDesc:
       'WhatsApp आणि Telegram कनेक्ट करा. कोणी संदेश पाठवल्यावर AI तुमच्यावतीने आपोआप उत्तर देतो.',
     securityPanelTitle: 'सुरक्षा',
-    securityPanelDesc:
-      'Joanium वरील प्रवेश सुरक्षित ठेवा आणि अॅप स्वतःला केव्हा लॉक करेल ते नियंत्रित करा.',
+    securityPanelDesc: 'Joanium वरील प्रवेश सुरक्षित ठेवा आणि अॅप स्वतःला केव्हा लॉक करेल ते नियंत्रित करा.',
     appPanelTitle: 'अ\u200dॅप',
     appPanelDesc: 'Joanium साठी सिस्टम-स्तरीय वर्तन.',
     shortcutsPanelTitle: 'शॉर्टकट',
@@ -156,8 +154,7 @@
     enterNameMin: 'किमान २ अक्षरांचे नाव प्रविष्ट करा.',
     finishRequired: '{name} साठी आवश्यक फील्ड पूर्ण करा.',
     resetTitle: 'Joanium रीसेट करायचे?',
-    resetBody:
-      'हे सर्व चॅट, इव्हेंट, API की, मेमरी आणि सेटिंग्ज कायमचे हटवेल. हे पूर्ववत केले जाऊ शकत नाही.',
+    resetBody: 'हे सर्व चॅट, इव्हेंट, API की, मेमरी आणि सेटिंग्ज कायमचे हटवेल. हे पूर्ववत केले जाऊ शकत नाही.',
     resetConfirm: 'होय, सर्वकाही रीसेट करा',
     resetCancel: 'रद्द करा',
     resetting: 'रीसेट होत आहे\u2026',
@@ -207,8 +204,7 @@
     createBtn: 'प्रकल्प तयार करा',
     savedTitle: 'जतन केलेले प्रकल्प',
     savedDesc: 'त्याचे कार्यक्षेत्र उघडण्यासाठी आणि त्याच्या चॅट एकत्र ठेवण्यासाठी प्रकल्प निवडा.',
-    empty:
-      'अद्याप कोणतेही प्रकल्प नाहीत. त्याचे फोल्डर, नोट्स आणि चॅट एकत्र ठेवण्यासाठी एक तयार करा.',
+    empty: 'अद्याप कोणतेही प्रकल्प नाहीत. त्याचे फोल्डर, नोट्स आणि चॅट एकत्र ठेवण्यासाठी एक तयार करा.',
     current: 'सध्याचे',
     missingFolder: 'फोल्डर सापडत नाही',
     lastOpened: 'शेवटचे {time} उघडले',
@@ -283,8 +279,7 @@
     badge: 'कौशल्य',
     cancel: 'रद्द करा',
     enableAllBody: 'हे सर्व {count} कौशल्ये सक्रिय करेल आणि प्रत्येक AI संभाषणात इंजेक्ट करेल.',
-    disableAllBody:
-      'हे सर्व {count} सक्रिय कौशल्ये निष्क्रिय करेल. AI यापुढे त्यांचा वापर करणार नाही.',
+    disableAllBody: 'हे सर्व {count} सक्रिय कौशल्ये निष्क्रिय करेल. AI यापुढे त्यांचा वापर करणार नाही.',
   },
   personas: {
     title: 'पर्सोना',
@@ -329,8 +324,7 @@
     installSuccess: 'यशस्वीरीत्या स्थापित झाले. आता ते तुमच्या स्थानिक लायब्ररीत उपलब्ध आहे.',
     installFailed: 'स्थापना अयशस्वी.',
     nothingTitle: 'दाखवण्यासाठी काहीही नाही',
-    nothingCopy:
-      'व्यापक शोध करून पाहा, फिल्टर बदला किंवा मार्केटप्लेस लोड होणे पूर्ण झाल्यावर परत या.',
+    nothingCopy: 'व्यापक शोध करून पाहा, फिल्टर बदला किंवा मार्केटप्लेस लोड होणे पूर्ण झाल्यावर परत या.',
     searchPlaceholder: 'मार्केटप्लेस शोधा...',
     sort: 'क्रमवारी लावा',
     installingItem: 'तुमच्या स्थानिक लायब्ररीत स्थापित होत आहे...',
@@ -448,7 +442,7 @@
     description: 'तुमचा स्मार्ट, विश्वासार्ह आणि मैत्रीपूर्ण वैयक्तिक AI सहाय्यक.',
     sponsorBtn: 'GitHub वर प्रायोजक करा',
     madeWithLove:
-      '<a href="https://joeljolly.vercel.app?source=joaniumclassic" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a> यांनी ❤️ ने बनवले',
+      '<a href="https://joeljolly.com?source=joaniumclassic" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a> यांनी ❤️ ने बनवले',
     downloading: 'अपडेट डाउनलोड होत आहे\u2026',
     updateReady: 'अपडेट तयार \u2014 बाहेर पडताना स्थापित होईल',
   },
@@ -458,8 +452,7 @@
   },
   events: {
     live: 'थेट',
-    description:
-      'प्रत्येक ऑटोमेशन, एजंट आणि चॅनेल परस्परसंवादाचा रिअल-टाइम लॉग — यश, अपयश आणि काय झाले.',
+    description: 'प्रत्येक ऑटोमेशन, एजंट आणि चॅनेल परस्परसंवादाचा रिअल-टाइम लॉग — यश, अपयश आणि काय झाले.',
     filterAll: 'सर्व',
     filterChannels: 'चॅनेल',
     filterErrors: 'त्रुटी',
@@ -470,12 +463,10 @@
     statErrors: 'त्रुटी',
     statSources: 'सक्रिय स्रोत',
     noEventsYet: 'अद्याप कोणतेही इव्हेंट नाहीत',
-    noEventsDesc:
-      'ऑटोमेशन चालल्यावर, एजंट पूर्ण झाल्यावर आणि चॅनेल संदेश हाताळले गेल्यावर इव्हेंट येथे दिसतील.',
+    noEventsDesc: 'ऑटोमेशन चालल्यावर, एजंट पूर्ण झाल्यावर आणि चॅनेल संदेश हाताळले गेल्यावर इव्हेंट येथे दिसतील.',
     detailEyebrow: 'इव्हेंट तपशील',
     clearTitle: 'सर्व इव्हेंट साफ करायचे?',
-    clearBody:
-      'हे सर्व रन इतिहास आणि चॅनेल संदेश लॉग कायमचे हटवेल. भविष्यातील रनमधील इव्हेंट येथे दिसत राहतील.',
+    clearBody: 'हे सर्व रन इतिहास आणि चॅनेल संदेश लॉग कायमचे हटवेल. भविष्यातील रनमधील इव्हेंट येथे दिसत राहतील.',
     cancel: 'रद्द करा',
     clearConfirm: 'सर्व साफ करा',
   },
@@ -487,8 +478,7 @@
     newTemplate: 'नवीन टेम्पलेट',
     eyebrow: 'टेम्पलेट',
     noTemplatesYet: 'अद्याप कोणतेही टेम्पलेट नाहीत',
-    noTemplatesDesc:
-      'पुन्हा वापरता येणारे /slash प्रॉम्प्ट ट्रिगर जतन करण्यासाठी आपले पहिले टेम्पलेट तयार करा.',
+    noTemplatesDesc: 'पुन्हा वापरता येणारे /slash प्रॉम्प्ट ट्रिगर जतन करण्यासाठी आपले पहिले टेम्पलेट तयार करा.',
     createFirst: 'आपले पहिले टेम्पलेट तयार करा',
     searchPlaceholder: 'slash ट्रिगर शोधा...',
     triggerLabel: 'Slash ट्रिगर',

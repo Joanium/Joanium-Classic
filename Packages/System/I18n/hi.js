@@ -32,7 +32,7 @@
     updatingMemory: 'मेमोरी अपडेट हो रही है…',
     catchingUpMemory: 'मेमोरी सिंक हो रही है…',
     madeWithLove:
-      '❤️ के साथ बनाया <a href="https://joeljolly.vercel.app?source=joaniumclassic" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a> द्वारा',
+      '❤️ के साथ बनाया <a href="https://joeljolly.com?source=joaniumclassic" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a> द्वारा',
   },
   project: {
     open: 'खोलें',
@@ -69,8 +69,7 @@
     debugProject: 'इस प्रोजेक्ट को डीबग करें',
     debugWorkspace: 'इस वर्कस्पेस को डीबग करें',
     whatBuild: 'मुझे क्या बनाना चाहिए?',
-    whatBuildPrompt:
-      '{scope} के आधार पर मुझे आगे क्या काम करना चाहिए, इसकी केंद्रित to-do सूची लिखें।',
+    whatBuildPrompt: '{scope} के आधार पर मुझे आगे क्या काम करना चाहिए, इसकी केंद्रित to-do सूची लिखें।',
     reviewScopePrompt: '{scope} का सारांश दें और शीर्ष 3 चीज़ें बताएँ जो मुझे आगे सुधारनी चाहिए।',
     debugScopePrompt:
       '{scope} में किसी समस्या को डीबग करने में मेरी मदद करें। आवश्यक फ़ाइलें माँगें और चरण-दर-चरण मार्गदर्शन दें।',
@@ -117,8 +116,7 @@
     mcpPanelDesc:
       'यहाँ Model Context Protocol सर्वर कनेक्ट करें। ब्राउज़र-नियंत्रण MCP टूल सर्वर कनेक्ट होने पर चैट में स्वतः दिखाई देते हैं।',
     channelsPanelTitle: 'चैनल',
-    channelsPanelDesc:
-      'WhatsApp और Telegram कनेक्ट करें। जब कोई संदेश भेजे, AI स्वतः आपकी ओर से उत्तर देता है।',
+    channelsPanelDesc: 'WhatsApp और Telegram कनेक्ट करें। जब कोई संदेश भेजे, AI स्वतः आपकी ओर से उत्तर देता है।',
     securityPanelTitle: 'सुरक्षा',
     securityPanelDesc: 'Joanium की पहुंच सुरक्षित करें और नियंत्रित करें कि ऐप कब खुद को लॉक करे।',
     appPanelTitle: 'ऐप',
@@ -390,8 +388,7 @@
     insightVerbosityTitle: 'प्रतिक्रिया विस्तार',
     // अंतर्दृष्टि पाठ
     insightTopModelText: '<strong>{model}</strong> — {calls} और {tokens} टोकन के साथ।',
-    insightPeakHourText:
-      'आप सबसे ज़्यादा <strong>{hour}</strong> पर चैट करते हैं — इस अवधि में {calls}।',
+    insightPeakHourText: 'आप सबसे ज़्यादा <strong>{hour}</strong> पर चैट करते हैं — इस अवधि में {calls}।',
     insightBusiestDayText: '<strong>{day}</strong> — {calls} और {tokens} टोकन के साथ।',
     insightTokenRatioText: '{outputPct}% आउटपुट, {inputPct}% इनपुट। {verdict}',
     insightOutputHeavy: 'आउटपुट-भारी — AI बहुत लिख रहा है।',
@@ -453,7 +450,7 @@
     description: 'आपका स्मार्ट, भरोसेमंद और मित्रवत AI व्यक्तिगत सहायक।',
     sponsorBtn: 'GitHub पर प्रायोजित करें',
     madeWithLove:
-      '❤️ के साथ बनाया <a href="https://joeljolly.vercel.app?source=joaniumclassic" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a> द्वारा',
+      '❤️ के साथ बनाया <a href="https://joeljolly.com?source=joaniumclassic" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a> द्वारा',
     downloading: 'अपडेट डाउनलोड हो रहा है\u2026',
     updateReady: 'अपडेट तैयार है \u2014 बंद करने पर इंस्टॉल होगा',
   },
@@ -463,8 +460,7 @@
   },
   events: {
     live: 'लाइव',
-    description:
-      'हर ऑटोमेशन, एजेंट और चैनल इंटरैक्शन का रीयल-टाइम लॉग — सफलताएँ, विफलताएँ और क्या हुआ।',
+    description: 'हर ऑटोमेशन, एजेंट और चैनल इंटरैक्शन का रीयल-टाइम लॉग — सफलताएँ, विफलताएँ और क्या हुआ।',
     filterAll: 'सभी',
     filterChannels: 'चैनल',
     filterErrors: 'त्रुटियाँ',
@@ -475,8 +471,7 @@
     statErrors: 'त्रुटियाँ',
     statSources: 'सक्रिय स्रोत',
     noEventsYet: 'अभी कोई इवेंट नहीं',
-    noEventsDesc:
-      'ऑटोमेशन चलने, एजेंट पूरे होने और चैनल संदेश संभाले जाने पर इवेंट यहाँ दिखाई देंगे।',
+    noEventsDesc: 'ऑटोमेशन चलने, एजेंट पूरे होने और चैनल संदेश संभाले जाने पर इवेंट यहाँ दिखाई देंगे।',
     detailEyebrow: 'इवेंट विवरण',
     clearTitle: 'सभी इवेंट साफ़ करें?',
     clearBody:
@@ -492,8 +487,7 @@
     newTemplate: 'नया टेम्पलेट',
     eyebrow: 'टेम्पलेट',
     noTemplatesYet: 'अभी कोई टेम्पलेट नहीं',
-    noTemplatesDesc:
-      'पुनः उपयोग योग्य /slash प्रॉम्प्ट ट्रिगर सहेजने के लिए अपना पहला टेम्पलेट बनाएं।',
+    noTemplatesDesc: 'पुनः उपयोग योग्य /slash प्रॉम्प्ट ट्रिगर सहेजने के लिए अपना पहला टेम्पलेट बनाएं।',
     createFirst: 'अपना पहला टेम्पलेट बनाएं',
     searchPlaceholder: 'slash ट्रिगर खोजें...',
     triggerLabel: 'Slash ट्रिगर',

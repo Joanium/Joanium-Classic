@@ -32,7 +32,7 @@
     updatingMemory: 'กำลังอัปเดตความจำ…',
     catchingUpMemory: 'กำลังตามทันความจำ…',
     madeWithLove:
-      'สร้างด้วย ❤️ โดย <a href="https://joeljolly.vercel.app?source=joaniumclassic" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>',
+      'สร้างด้วย ❤️ โดย <a href="https://joeljolly.com?source=joaniumclassic" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>',
   },
   project: {
     open: 'เปิด',
@@ -53,17 +53,13 @@
   },
   prompts: {
     reviewCode: 'ตรวจสอบโค้ด',
-    reviewCodePrompt:
-      'ตรวจสอบโค้ดหรือแนวทางที่ฉันแบ่งปัน และชี้ให้เห็นการปรับปรุง 3 อันดับแรกที่คุณจะทำ',
+    reviewCodePrompt: 'ตรวจสอบโค้ดหรือแนวทางที่ฉันแบ่งปัน และชี้ให้เห็นการปรับปรุง 3 อันดับแรกที่คุณจะทำ',
     debugIssue: 'แก้ไขปัญหา',
-    debugIssuePrompt:
-      'ช่วยฉันแก้ไขปัญหา ขอโค้ด บันทึก หรือข้อความแสดงข้อผิดพลาดที่คุณต้องการและแนะนำทีละขั้นตอน',
+    debugIssuePrompt: 'ช่วยฉันแก้ไขปัญหา ขอโค้ด บันทึก หรือข้อความแสดงข้อผิดพลาดที่คุณต้องการและแนะนำทีละขั้นตอน',
     planFeature: 'วางแผนฟีเจอร์',
-    planFeaturePrompt:
-      'ช่วยฉันวางแผนฟีเจอร์ใหม่พร้อมไมล์สโตน ความเสี่ยง และลำดับการดำเนินการที่ชัดเจน',
+    planFeaturePrompt: 'ช่วยฉันวางแผนฟีเจอร์ใหม่พร้อมไมล์สโตน ความเสี่ยง และลำดับการดำเนินการที่ชัดเจน',
     generateStarter: 'สร้างโค้ดเริ่มต้น',
-    generateStarterPrompt:
-      'สร้างโค้ดเริ่มต้นสำหรับสิ่งที่ฉันต้องการสร้างและบอกฉันว่าต้องสร้างไฟล์ใดบ้าง',
+    generateStarterPrompt: 'สร้างโค้ดเริ่มต้นสำหรับสิ่งที่ฉันต้องการสร้างและบอกฉันว่าต้องสร้างไฟล์ใดบ้าง',
     reviewProject: 'ตรวจสอบโปรเจกต์นี้',
     reviewWorkspace: 'ตรวจสอบพื้นที่ทำงานนี้',
     debugProject: 'แก้ไขโปรเจกต์นี้',
@@ -72,8 +68,7 @@
     whatBuildPrompt: 'เขียนรายการสิ่งที่ต้องทำสำหรับสิ่งที่ฉันควรทำต่อไปตาม {scope}',
     reviewScopePrompt: 'สรุป {scope} และชี้ให้เห็น 3 สิ่งที่ฉันควรปรับปรุงต่อไป',
     debugScopePrompt: 'ช่วยฉันแก้ไขปัญหาใน {scope} ขอไฟล์ที่คุณต้องการและแนะนำทีละขั้นตอน',
-    planScopePrompt:
-      'วางแผนฟีเจอร์ถัดไปสำหรับ {scope} พร้อมไมล์สโตน ความเสี่ยง และลำดับการดำเนินการที่ชัดเจน',
+    planScopePrompt: 'วางแผนฟีเจอร์ถัดไปสำหรับ {scope} พร้อมไมล์สโตน ความเสี่ยง และลำดับการดำเนินการที่ชัดเจน',
     thisWorkspace: 'พื้นที่ทำงานนี้',
     theProject: 'โปรเจกต์ "{name}"',
   },
@@ -82,8 +77,7 @@
     title: 'เบราว์เซอร์ในตัว',
     urlPlaceholder: 'กิจกรรมเบราว์เซอร์ AI จะปรากฏที่นี่เมื่อ Joanium เริ่มนำทาง',
     emptyTitle: 'ดูเบราว์เซอร์ AI ทำงานสด',
-    emptyCopy:
-      'ขอให้ Joanium เปิดไซต์ ค้นหา เปรียบเทียบตัวเลือก หรือกรอกแบบฟอร์ม แล้วหน้าสดจะปรากฏที่นี่',
+    emptyCopy: 'ขอให้ Joanium เปิดไซต์ ค้นหา เปรียบเทียบตัวเลือก หรือกรอกแบบฟอร์ม แล้วหน้าสดจะปรากฏที่นี่',
   },
   settings: {
     title: 'การตั้งค่าพื้นที่ทำงาน',
@@ -109,14 +103,12 @@
     providersPanelDesc:
       'เชื่อมต่อโมเดลที่โฮสต์ด้วยคีย์ API หรือชี้ Joanium ไปยังเซิร์ฟเวอร์ Ollama หรือ LM Studio ในเครื่อง เมื่อเซิร์ฟเวอร์ในเครื่องเข้าถึงได้ Joanium จะตรวจจับโมเดลที่มีอยู่โดยอัตโนมัติ',
     connectorsPanelTitle: 'ตัวเชื่อมต่อ',
-    connectorsPanelDesc:
-      'เชื่อมต่อพื้นที่ทำงานของคุณเพื่อให้ AI รู้เกี่ยวกับอีเมล รีโพ ไฟล์ และการดำเนินการอัตโนมัติ',
+    connectorsPanelDesc: 'เชื่อมต่อพื้นที่ทำงานของคุณเพื่อให้ AI รู้เกี่ยวกับอีเมล รีโพ ไฟล์ และการดำเนินการอัตโนมัติ',
     mcpPanelTitle: 'เซิร์ฟเวอร์ MCP',
     mcpPanelDesc:
       'เชื่อมต่อเซิร์ฟเวอร์ Model Context Protocol ที่นี่ เครื่องมือ MCP ควบคุมเบราว์เซอร์จะปรากฏในแชทโดยอัตโนมัติเมื่อเชื่อมต่อเซิร์ฟเวอร์แล้ว',
     channelsPanelTitle: 'ช่องทาง',
-    channelsPanelDesc:
-      'เชื่อมต่อ WhatsApp และ Telegram เมื่อมีคนส่งข้อความเข้ามา AI จะตอบแทนคุณโดยอัตโนมัติ',
+    channelsPanelDesc: 'เชื่อมต่อ WhatsApp และ Telegram เมื่อมีคนส่งข้อความเข้ามา AI จะตอบแทนคุณโดยอัตโนมัติ',
     securityPanelTitle: 'ความปลอดภัย',
     securityPanelDesc: 'ปกป้องการเข้าถึง Joanium และควบคุมว่าแอปจะล็อกตัวเองเมื่อใด',
     appPanelTitle: 'แอป',
@@ -133,8 +125,7 @@
     appLock: 'ล็อกแอป',
     appLockHint: 'ต้องใช้รหัสผ่านทุกครั้งที่เปิด Joanium',
     autoLockAfterInactivity: 'ล็อกอัตโนมัติเมื่อไม่มีการใช้งาน',
-    autoLockAfterInactivityHint:
-      'กลับไปยังหน้าจอล็อกโดยอัตโนมัติเมื่อไม่มีการใช้งานในแอปตามเวลาที่เลือก',
+    autoLockAfterInactivityHint: 'กลับไปยังหน้าจอล็อกโดยอัตโนมัติเมื่อไม่มีการใช้งานในแอปตามเวลาที่เลือก',
     appLanguage: 'ภาษาของแอป',
     appLanguageHint: 'ภาษาที่ใช้ทั่วทั้งแอปและโดย AI เมื่อตอบกลับคุณ',
     dangerZone: 'โซนอันตราย',
@@ -153,8 +144,7 @@
     enterNameMin: 'ป้อนชื่อที่มีอย่างน้อย 2 ตัวอักษร',
     finishRequired: 'กรอกช่องที่จำเป็นสำหรับ {name} ให้ครบ',
     resetTitle: 'รีเซ็ต Joanium?',
-    resetBody:
-      'การดำเนินการนี้จะลบแชท กิจกรรม คีย์ API ความจำ และการตั้งค่าทั้งหมดอย่างถาวร ไม่สามารถย้อนกลับได้',
+    resetBody: 'การดำเนินการนี้จะลบแชท กิจกรรม คีย์ API ความจำ และการตั้งค่าทั้งหมดอย่างถาวร ไม่สามารถย้อนกลับได้',
     resetConfirm: 'ใช่ รีเซ็ตทุกอย่าง',
     resetCancel: 'ยกเลิก',
     resetting: 'กำลังรีเซ็ต\u2026',
@@ -253,8 +243,7 @@
   skills: {
     title: 'ทักษะ',
     tagline: 'บริบทและเครื่องมือ',
-    description:
-      'เปิดใช้งานทักษะเพื่อเพิ่มความสามารถพิเศษให้ทุกแชท ทักษะที่ปิดใช้งานจะไม่ถูกส่งเข้า AI context',
+    description: 'เปิดใช้งานทักษะเพื่อเพิ่มความสามารถพิเศษให้ทุกแชท ทักษะที่ปิดใช้งานจะไม่ถูกส่งเข้า AI context',
     noSkillsYet: 'ยังไม่มีทักษะ',
     noSkillsDesc: 'ติดตั้งทักษะจากมาร์เก็ตเพลส',
     goMarketplace: 'ไปที่มาร์เก็ตเพลส',
@@ -279,8 +268,7 @@
     badge: 'ทักษะ',
     cancel: 'ยกเลิก',
     enableAllBody: 'การดำเนินการนี้จะเปิดใช้งานทักษะทั้งหมด {count} รายการและส่งเข้าทุกการสนทนา AI',
-    disableAllBody:
-      'การดำเนินการนี้จะปิดใช้งานทักษะที่ใช้งานอยู่ทั้งหมด {count} รายการ AI จะไม่ใช้งานอีกต่อไป',
+    disableAllBody: 'การดำเนินการนี้จะปิดใช้งานทักษะที่ใช้งานอยู่ทั้งหมด {count} รายการ AI จะไม่ใช้งานอีกต่อไป',
   },
   personas: {
     title: 'เพอร์โซนา',
@@ -398,16 +386,13 @@
     insightAvgShort: 'การแลกเปลี่ยนสั้นและรวดเร็ว',
     insightAvgMedium: 'การสนทนาความยาวปานกลาง',
     insightMultiProviderText: 'คุณใช้ <strong>{count} ผู้ให้บริการ</strong> ในช่วงนี้: {names}',
-    insightMostEfficientText:
-      '<strong>{model}</strong> ให้คุณค่าที่ดีที่สุดที่ ${rate} ต่อ 1K โทเค็นในช่วงนี้',
-    insightWeekendMoreText:
-      'คุณใช้ AI <strong>{ratio}x</strong> มากกว่าใน<strong>{heavier}</strong>',
+    insightMostEfficientText: '<strong>{model}</strong> ให้คุณค่าที่ดีที่สุดที่ ${rate} ต่อ 1K โทเค็นในช่วงนี้',
+    insightWeekendMoreText: 'คุณใช้ AI <strong>{ratio}x</strong> มากกว่าใน<strong>{heavier}</strong>',
     insightWeekendStrictly: 'ไม่มีการใช้งานในสุดสัปดาห์ — ใช้เฉพาะวันทำงาน',
     insightWeekendOnly: 'ใช้งานเฉพาะสุดสัปดาห์ — คุณเก็บ AI ไว้สำหรับเวลาว่าง',
     insightTopSpendingText:
       '<strong>{provider}</strong> คิดเป็น <strong>{share}%</strong> ของค่าใช้จ่ายทั้งหมด ({cost}) ใน {calls}',
-    insightVerbosityText:
-      'เฉลี่ย <strong>{tokens}</strong> โทเค็นส่งออกต่อการเรียก {verdict}{modelNote}',
+    insightVerbosityText: 'เฉลี่ย <strong>{tokens}</strong> โทเค็นส่งออกต่อการเรียก {verdict}{modelNote}',
     insightVerbosityHeavy: 'ละเอียดมาก — AI เขียนการตอบสนองที่ยาวและมีรายละเอียด',
     insightVerbosityModerate: 'การตอบสนองมีรายละเอียดปานกลาง',
     insightVerbosityConcise: 'การตอบสนองกระชับ — สั้นและตรงประเด็น',
@@ -441,7 +426,7 @@
     description: 'ผู้ช่วย AI ส่วนตัวที่ฉลาด เชื่อถือได้ และเป็นมิตรของคุณ',
     sponsorBtn: 'สนับสนุนบน GitHub',
     madeWithLove:
-      'สร้างด้วย ❤️ โดย <a href="https://joeljolly.vercel.app?source=joaniumclassic" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>',
+      'สร้างด้วย ❤️ โดย <a href="https://joeljolly.com?source=joaniumclassic" target="_blank" rel="Joanium" class="credit-name">Joel Jolly</a>',
     downloading: 'กำลังดาวน์โหลดอัปเดต\u2026',
     updateReady: 'อัปเดตพร้อมแล้ว \u2014 ติดตั้งเมื่อออก',
   },
@@ -463,8 +448,7 @@
     statErrors: 'ข้อผิดพลาด',
     statSources: 'แหล่งที่มาที่ใช้งานอยู่',
     noEventsYet: 'ยังไม่มีกิจกรรม',
-    noEventsDesc:
-      'กิจกรรมจะปรากฏที่นี่เมื่อการทำงานอัตโนมัติทำงาน เอเจนต์เสร็จสิ้น และข้อความช่องทางถูกจัดการ',
+    noEventsDesc: 'กิจกรรมจะปรากฏที่นี่เมื่อการทำงานอัตโนมัติทำงาน เอเจนต์เสร็จสิ้น และข้อความช่องทางถูกจัดการ',
     detailEyebrow: 'รายละเอียดกิจกรรม',
     clearTitle: 'ล้างกิจกรรมทั้งหมด?',
     clearBody:
@@ -475,8 +459,7 @@
   templates: {
     title: 'เทมเพลต',
     tagline: 'พรอมต์และตัวทริกเกอร์',
-    description:
-      'บันทึกพรอมต์ที่ใช้ซ้ำได้เป็นตัวทริกเกอร์ /slash พิมพ์ตัวทริกเกอร์ในแชทและพรอมต์จะขยายออกทันที',
+    description: 'บันทึกพรอมต์ที่ใช้ซ้ำได้เป็นตัวทริกเกอร์ /slash พิมพ์ตัวทริกเกอร์ในแชทและพรอมต์จะขยายออกทันที',
     newTemplate: 'เทมเพลตใหม่',
     eyebrow: 'เทมเพลต',
     noTemplatesYet: 'ยังไม่มีเทมเพลต',

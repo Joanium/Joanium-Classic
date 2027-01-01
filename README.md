@@ -179,5 +179,5 @@ Commercial use requires a separate paid license. Contact **Joel Jolly** at
 
 <p align="center">
   If Joanium is useful to you, a ⭐ on GitHub goes a long way.<br>
-  Made with ❤️ by <a href="https://joeljolly.vercel.app">Joel Jolly</a>
+  Made with ❤️ by <a href="https://joeljolly.com">Joel Jolly</a>
 </p>
